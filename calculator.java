@@ -4,7 +4,7 @@ public class Calculator {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("=== Simple Calculator ===");
+        System.out.println("My  Calculator");
 
         System.out.print("Enter first number: ");
         double num1 = scanner.nextDouble();
